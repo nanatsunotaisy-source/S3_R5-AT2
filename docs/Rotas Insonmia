@@ -1,0 +1,87 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_154cead6643349c6b029047d7d7a7137
+  created: 1764373407335
+  modified: 1764373407335
+  description: ""
+collection:
+  - name: Livros
+    meta:
+      id: fld_0408f09909404b369c20f2017e252528
+      created: 1764375545265
+      modified: 1764375557335
+      sortKey: -1764375545265
+      description: ""
+    children:
+      - url: http://localhost:8081/livros
+        name: Cadastrar Livro
+        meta:
+          id: req_39f5e627e18c49eab19fac5a3868c473
+          created: 1764373407351
+          modified: 1764375570426
+          isPrivate: false
+          description: ""
+          sortKey: -1764375554301
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"titulo": "os três macacos",
+            	"anoPublicacao": 1999,
+            	"nomeAutor": "jaison",
+            	"quantExemplares": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/livros
+        name: Mostrar Livros
+        meta:
+          id: req_3d4b8612779945a798c72449d09eaeb5
+          created: 1764375577782
+          modified: 1764375605663
+          isPrivate: false
+          description: ""
+          sortKey: -1764375577782
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_63ea0f3751d980f482bf25164cdc493a68594004
+    created: 1764373407343
+    modified: 1764373407343
+environments:
+  name: Base Environment
+  meta:
+    id: env_63ea0f3751d980f482bf25164cdc493a68594004
+    created: 1764373407340
+    modified: 1764373407340
+    isPrivate: false

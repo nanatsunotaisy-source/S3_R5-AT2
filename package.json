@@ -1,16 +1,7 @@
 {
   "dependencies": {
-    "express": "^5.1.0"
-  },
-  "name": "modeladobd",
-  "version": "1.0.0",
-  "main": "app.js",
-  "devDependencies": {},
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+    "express": "^5.1.0",
+    "mssql": "^12.1.1",
+    "tedious": "^19.1.3"
+  }
 }
